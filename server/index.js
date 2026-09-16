@@ -32,3 +32,5 @@ app.listen(port,()=>{
     console.log("Server Started")
     connectDb()
 })
+
+module.exports = app
