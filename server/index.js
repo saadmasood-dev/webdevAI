@@ -33,4 +33,4 @@ app.listen(port,()=>{
     connectDb()
 })
 
-module.exports = app
+export default app
